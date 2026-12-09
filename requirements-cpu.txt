@@ -1,0 +1,14 @@
+# CPU 通用轻量版依赖（无 NVIDIA 独显 / 核显轻薄本首选，体积轻巧）
+
+# 核心语音识别引擎（含 Silero VAD 与 PyAV）
+faster-whisper>=1.1.0,<2.0.0
+numpy>=1.26.0,<3.0.0
+
+# 桌面 UI 精简核心包（含 QtCore / QtGui / QtWidgets / QPdfWriter，不含冗余 WebEngine）
+PySide6-Essentials>=6.7.0,<7.0.0
+
+# Word (.docx) 书稿排版导出支持
+python-docx>=1.1.0,<2.0.0
+
+# 内置静态 FFmpeg 兜底引擎（当系统未配置全局 FFmpeg PATH 时自动启用）
+imageio-ffmpeg>=0.5.1,<1.0.0

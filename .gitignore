@@ -1,0 +1,46 @@
+# Python virtual environments & auto-provisioned portable runtime
+.venv/
+.runtime/
+venv/
+env/
+
+# Local Whisper models, temp files & checkpoints (never push large binaries)
+models/
+.temp/
+.checkpoints/
+*.part.txt
+*.part.meta.json
+*.part.meta.json.tmp
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local media / exported test documents
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.flac
+*.ogg
+*.opus
+*.wma
+*.mp4
+*.mkv
+*.webm
+*.docx
+*.pdf
+*_转写文稿.*
+*_纯文本稿.*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

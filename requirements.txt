@@ -1,0 +1,5 @@
+# 默认轻量安装清单（CPU 通用版）。
+# 若电脑配备 NVIDIA 独立显卡并希望启用 CUDA 加速，请改用：
+#   pip install -r requirements-cuda.txt
+# 或直接双击 run.bat 由引导脚本自动检测显卡并选择对应清单。
+-r requirements-cpu.txt

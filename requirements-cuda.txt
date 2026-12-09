@@ -1,0 +1,5 @@
+# NVIDIA 独显 CUDA 12 加速版依赖（免装全局 CUDA Toolkit，自动挂载运行库）
+-r requirements-cpu.txt
+
+nvidia-cublas-cu12; platform_system == "Windows" or platform_system == "Linux"
+nvidia-cudnn-cu12; platform_system == "Windows" or platform_system == "Linux"
